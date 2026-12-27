@@ -1,8 +1,8 @@
-# Space-manager-for-Linux
+# Space-manager-for-Mac OS
 
-Guide d'instalation : Linux
+Guide d'instalation : Mac OS (tout processeur confondu)
 
-1- Téléchargez le dépot (fichier) SpaceManager-1.1.0x64.msi
+1- Téléchargez le dépot (fichier) SpaceManager-1.1.0-macos-universal.dmg
 
 2- Suivez les étapes d'installation de votre machine
 
